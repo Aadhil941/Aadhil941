@@ -9,7 +9,7 @@ I specialize in designing, building, and optimizing scalable web applications. M
 ### 🧠 Tech Expertise
 
 * **Frontend**: Angular, React.js, Next.js, JavaScript
-* **Backend**: Laravel, Node.js, Express.js, CodeIgniter
+* **Backend**: Laravel, Node.js, Express.js, CodeIgniter, PHP
 * **Databases**: MySQL, PostgreSQL, MongoDB, MS SQL
 * **DevOps & Tools**: Docker, Jenkins, Git, AWS, Azure, JIRA, CI/CD, Linux, Bash
 * **API & Integrations**: Swagger, Postman, Sentry, Jibble, IIS
@@ -22,7 +22,7 @@ I specialize in designing, building, and optimizing scalable web applications. M
 * **QHSE System**: Full-stack solution using Angular, Laravel, MySQL, Docker, and Sentry
 * **Hotel Management System**: Frontend built with React, Next.js, .NET Core, and MS SQL
 * **School Management System**: Complete system using Angular, Laravel, CodeIgniter, AWS
-* **Club Management Platform**: Full-stack app with Angular Material, Node.js, PostgreSQL
+* **Club Management Platform**: Full-stack app with Angular Material, Laravel, Node.js, PostgreSQL
 * **API Integrations**: For React Native mobile app using Laravel and AWS services
 
 ---
