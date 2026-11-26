@@ -1,6 +1,6 @@
 ### 👋 About Me
 
-Hi, I’m **Aadhil Ahamad**, a passionate **Senior Software Engineer** with over **5+ years of hands-on experience** in designing and developing scalable, high-performance web applications. I hold a **Bachelor’s Degree in Computer Science** from the **University of Peradeniya**, along with a **Diploma in Information Technology** from the **University of Colombo School of Computing**.
+Hi, I’m **Aadhil Ahamad**, a passionate **Senior Software Engineer** with over **6+ years of hands-on experience** in designing and developing scalable, high-performance web applications. I hold a **Bachelor’s Degree in Computer Science** from the **University of Peradeniya**, along with a **Diploma in Information Technology** from the **University of Colombo School of Computing**.
 
 I specialize in **full-stack development**, with strong expertise across **frontend frameworks, backend architectures, RESTful APIs, database design**, and **modern DevOps practices**. I enjoy solving complex business problems and delivering clean, maintainable, and efficient solutions.
 
