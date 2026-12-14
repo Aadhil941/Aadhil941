@@ -1,20 +1,18 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:2563eb,100:7c3aed&height=200&section=header&text=Aadhil%20Ahamad&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20AI%20%26%20Agentic%20Systems&descAlignY=58&descSize=18" alt="Aadhil Ahamad" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:2563eb,100:7c3aed&height=200&section=header&text=Aadhil%20Ahamad&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Senior%20Software%20Engineer%20%7C%20Full%20Stack%20%7C%20AI%20and%20Agentic%20Systems&descAlignY=58&descSize=18" alt="Aadhil Ahamad, Senior Software Engineer" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
-  <a href="https://github.com/Aadhil941">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Senior+Software+Engineer+%40+OSOS;6%2B+years+building+scalable+full-stack+systems;Angular%2C+React%2C+Laravel+and+Node.js;Building+multi-agent+AI+systems+with+LangChain;Agentic+workflows+with+Claude+Code+and+Cursor;From+Kandy%2C+Sri+Lanka" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Senior+Software+Engineer+%40+OSOS;6%2B+years+building+scalable+full-stack+systems;Angular%2C+React%2C+Laravel+and+Node.js;Building+multi-agent+AI+systems+with+LangChain;Agentic+workflows+with+Claude+Code+and+Cursor" alt="Senior Software Engineer, full stack and AI" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aadhil941/"><img src="https://img.shields.io/badge/LinkedIn-aadhil941-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Experience-6%2B%20years-0f766e?style=for-the-badge&logo=codeforces&logoColor=white" alt="6+ years" />
-  <img src="https://img.shields.io/badge/Location-Kandy%2C%20Sri%20Lanka-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kandy, Sri Lanka" />
-  <img src="https://komarev.com/ghpvc/?username=Aadhil941&style=for-the-badge&color=2563eb&label=Profile+views" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/aadhil941/"><img src="https://img.shields.io/badge/LinkedIn-aadhil941-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="Connect on LinkedIn" /></a>
+  <a href="mailto:aadhil116@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" title="Send me an email" /></a>
+  <img src="https://img.shields.io/badge/Experience-6%2B%20years-0f766e?style=for-the-badge&logo=codeforces&logoColor=white" alt="6+ years of experience" title="6+ years in software engineering" />
+  <img src="https://img.shields.io/badge/Location-Kandy%2C%20Sri%20Lanka-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kandy, Sri Lanka" title="Based in Kandy, Sri Lanka" />
 </p>
 
 ---
@@ -28,105 +26,133 @@ architecture and APIs to the UI people use every day.
 Lately I've been going deep into **AI engineering**: multi-agent systems, retrieval, guardrails, evaluation and
 **agentic development workflows**, and bringing the same engineering discipline to them that I use for web systems.
 
-```ts
-const aadhil = {
-  role: "Senior Software Engineer (Full Stack)",
-  company: "OSOS",
-  basedIn: "Kandy, Sri Lanka 🇱🇰",
-  focus: ["Full-stack architecture", "Multi-tenant SaaS", "AI agents & agentic workflows"],
-  currentlyLearning: ["LangChain / LangGraph", "RAG & evals", "LLM observability"],
-  languages: ["English", "Tamil", "Sinhala"],
-  motto: "Clean architecture, measurable impact, always learning.",
-};
-```
+<table>
+  <tr>
+    <td>💼 <b>Role</b></td>
+    <td>Senior Software Engineer (Full Stack) at <b>OSOS</b></td>
+  </tr>
+  <tr>
+    <td>🎯 <b>Focus</b></td>
+    <td>Full-stack architecture · Multi-tenant SaaS · AI agents and agentic workflows</td>
+  </tr>
+  <tr>
+    <td>🌱 <b>Learning</b></td>
+    <td>LangChain and LangGraph · RAG and evaluations · LLM observability</td>
+  </tr>
+  <tr>
+    <td>🗣️ <b>Languages</b></td>
+    <td>English · Tamil · Sinhala</td>
+  </tr>
+  <tr>
+    <td>💡 <b>Motto</b></td>
+    <td><i>Clean architecture, measurable impact, always learning.</i></td>
+  </tr>
+</table>
 
 ## 🏆 Impact at a glance
 
-| ⚡ | What I did | Result |
+| | What I did | Result |
 |:--:|---|---|
 | 🛡️ | Led architectural refactoring of an enterprise QHSE platform | **~30% fewer production incidents** |
 | 🚀 | Improved CI/CD pipelines and release automation | **~40% less manual deployment effort** |
 | 🏢 | Built a group/company hierarchy for a multi-tenant platform | **Multi-company operations** on one system |
 | 🔔 | Real-time push notifications (Laravel Reverb) and Redis queues | **Real-time alerts** and high-throughput jobs |
 | 👥 | Club management platform: membership, bookings, billing | **Thousands of active users** |
-| 🧑‍🏫 | Code reviews, release planning and mentoring | **Junior and mid-level engineers** mentored |
-
-## 🤖 Currently building: AgriVibe
-
-<table>
-<tr>
-<td width="60%">
-
-A **multi-agent paddy advisory system** for Sri Lankan farmers, built as my final project for the
-**STEMLink AI Engineer** programme. An orchestrator agent gathers evidence from weather, satellite
-(Copernicus Sentinel-2 NDVI) and knowledge agents (RAG over Pinecone with a reranker) and gives one grounded
-recommendation.
-
-**My extensions**
-- 🛡️ **Safety Net**: prompt-injection defence, planted-document fencing, NIC/phone redaction everywhere
-- ❓ **Ask First**: one short clarifying question when the field or problem is missing, at most twice
-- 🧪 104 unit tests with fakes, 28 golden evals, an LLM-judged **CI eval gate** in GitHub Actions
-- 📈 Langfuse tracing, deployed on **AWS EC2** with Docker Compose and Nginx
-
-</td>
-<td width="40%">
-
-<a href="https://github.com/Aadhil941/agrivibes">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=agrivibes&theme=tokyonight&hide_border=true" alt="AgriVibe" />
-</a>
-
-`LangChain` `LangGraph` `FastAPI` `MCP` `Pinecone` `Langfuse` `Docker` `AWS EC2`
-
-</td>
-</tr>
-</table>
+| 🤝 | Code reviews, release planning and mentoring | **Junior and mid-level engineers** mentored |
 
 ## 🧰 Tech stack
 
-<p align="center">
-  <b>Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,materialui,html,css&theme=dark" alt="Frontend" />
-</p>
-<p align="center">
-  <b>Backend</b><br/>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,fastapi&theme=dark" alt="Backend" />
-</p>
-<p align="center">
-  <b>Data</b><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase&theme=dark" alt="Data" />
-</p>
-<p align="center">
-  <b>DevOps, cloud and observability</b><br/>
-  <img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,aws,azure,nginx,linux,git,gitlab,sentry,grafana&theme=dark" alt="DevOps" />
-</p>
-<p align="center">
-  <b>Testing and tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=vitest,postman,figma&theme=dark" alt="Tools" />
-</p>
+<sub>Hover over an icon to see its name.</sub>
 
-### 🧠 AI and agentic toolbox
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logoColor=white" alt="Pinecone" />
-  <img src="https://img.shields.io/badge/Langfuse-0F172A?style=flat-square&logoColor=white" alt="Langfuse" />
-  <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square&logoColor=white" alt="MCP" />
-  <img src="https://img.shields.io/badge/Ruflo-7c3aed?style=flat-square&logoColor=white" alt="Ruflo" />
-  <img src="https://img.shields.io/badge/Base44-2563eb?style=flat-square&logoColor=white" alt="Base44" />
-  <img src="https://img.shields.io/badge/Emergent-0f766e?style=flat-square&logoColor=white" alt="Emergent" />
-  <img src="https://img.shields.io/badge/Hermes%20Agent-ea580c?style=flat-square&logoColor=white" alt="Hermes Agent" />
-</p>
+<table>
+  <tr>
+    <td width="170"><b>🎨 Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=angular" width="44" height="44" alt="Angular" title="Angular" />
+      <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" title="React" />
+      <img src="https://skillicons.dev/icons?i=nextjs" width="44" height="44" alt="Next.js" title="Next.js" />
+      <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript" />
+      <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript" />
+      <img src="https://skillicons.dev/icons?i=materialui" width="44" height="44" alt="Material UI" title="Material UI" />
+      <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5" />
+      <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>⚙️ Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=php" width="44" height="44" alt="PHP" title="PHP" />
+      <img src="https://skillicons.dev/icons?i=laravel" width="44" height="44" alt="Laravel" title="Laravel" />
+      <img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js" />
+      <img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express.js" title="Express.js" />
+      <img src="https://skillicons.dev/icons?i=python" width="44" height="44" alt="Python" title="Python" />
+      <img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>🗄️ Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" title="MySQL" />
+      <img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" />
+      <img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB" title="MongoDB" />
+      <img src="https://skillicons.dev/icons?i=redis" width="44" height="44" alt="Redis" title="Redis" />
+      <img src="https://skillicons.dev/icons?i=firebase" width="44" height="44" alt="Firebase" title="Firebase" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>☁️ Cloud and DevOps</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker" />
+      <img src="https://skillicons.dev/icons?i=jenkins" width="44" height="44" alt="Jenkins" title="Jenkins" />
+      <img src="https://skillicons.dev/icons?i=githubactions" width="44" height="44" alt="GitHub Actions" title="GitHub Actions" />
+      <img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="AWS" title="AWS" />
+      <img src="https://skillicons.dev/icons?i=azure" width="44" height="44" alt="Azure" title="Azure" />
+      <img src="https://skillicons.dev/icons?i=nginx" width="44" height="44" alt="Nginx" title="Nginx" />
+      <img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux" title="Linux" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>🔍 Monitoring</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=sentry" width="44" height="44" alt="Sentry" title="Sentry" />
+      <img src="https://skillicons.dev/icons?i=grafana" width="44" height="44" alt="Grafana" title="Grafana" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>🧪 Testing and tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vitest" width="44" height="44" alt="Vitest" title="Vitest" />
+      <img src="https://skillicons.dev/icons?i=postman" width="44" height="44" alt="Postman" title="Postman" />
+      <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git" />
+      <img src="https://skillicons.dev/icons?i=gitlab" width="44" height="44" alt="GitLab" title="GitLab" />
+      <img src="https://skillicons.dev/icons?i=figma" width="44" height="44" alt="Figma" title="Figma" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>🤖 AI and agentic</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" title="Claude Code: agentic coding" />
+      <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" title="Cursor: AI code editor" />
+      <img src="https://img.shields.io/badge/GitHub%20Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" title="GitHub Copilot: AI pair programmer" />
+      <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" title="Google Antigravity: agentic development" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" title="LangChain and LangGraph: agent frameworks" />
+      <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" alt="Pinecone" title="Pinecone: vector database for RAG" />
+      <img src="https://img.shields.io/badge/Langfuse-0F172A?style=for-the-badge&logoColor=white" alt="Langfuse" title="Langfuse: LLM tracing and evaluation" />
+      <img src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logoColor=white" alt="MCP" title="Model Context Protocol: tools for AI agents" />
+      <img src="https://img.shields.io/badge/Ruflo-7c3aed?style=for-the-badge&logoColor=white" alt="Ruflo" title="Ruflo: multi-agent orchestration" />
+      <img src="https://img.shields.io/badge/Base44-2563eb?style=for-the-badge&logoColor=white" alt="Base44" title="Base44: AI app builder" />
+      <img src="https://img.shields.io/badge/Emergent-0f766e?style=for-the-badge&logoColor=white" alt="Emergent" title="Emergent: AI app builder" />
+      <img src="https://img.shields.io/badge/Hermes%20Agent-ea580c?style=for-the-badge&logoColor=white" alt="Hermes Agent" title="Hermes Agent: AI agents on messaging gateways" />
+    </td>
+  </tr>
+</table>
 
 ## 🛣️ My journey
 
 | When | Role | Highlights |
 |---|---|---|
 | **2025 – now** | 🚀 Senior Software Engineer (Full Stack), **OSOS** | Multi-tenant QHSE platform, real-time alerts, AI-assisted features, Ruflo multi-agent orchestration with Claude |
-| **2025 – now** | 🤖 AI-driven development (projects) | Agents on a Telegram gateway (Base44, Hermes Agent), AgriVibe multi-agent system |
+| **2025 – now** | 🤖 AI-driven development | AI agents on a Telegram gateway (Base44, Hermes Agent), multi-agent systems with LangChain |
 | **2021 – 2025** | 💻 Software Engineer (Full Stack), **OSOS** | Risk and reporting modules, HSE dashboards, club management platform |
 | **2021 – 2022** | 🎨 Frontend Developer (part-time), **Code Bridge Dev** | Hotel booking platform with React and Next.js, OTP login, Google Maps |
 | **2020 – 2021** | 🧩 Junior Software Developer, **OSOS** | School management system, automated attendance, Firebase notifications |
@@ -140,8 +166,8 @@ recommendation.
   <a href="https://github.com/Aadhil941/ADS-CRM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=ADS-CRM&theme=tokyonight&hide_border=true" alt="ADS-CRM" /></a>
 </p>
 
-- **AgriVibe**: multi-agent AI advisor with guardrails, clarifying questions, evals and an AWS deployment
-- **Gmail List Viewer**: secure Gmail viewer with OAuth2 (XOAUTH2), IMAP sync, JWT and background jobs
+- **AgriVibe**: a multi-agent AI paddy advisor with guardrails, clarifying questions, evaluations and an AWS deployment
+- **Gmail List Viewer**: a secure Gmail viewer with OAuth2 (XOAUTH2), IMAP sync, JWT and background jobs
 - **CRM & Operations Platform**: contacts, leads, opportunities and BI dashboards
 - **Customer Account Management**: clean architecture, OpenAPI, Docker, Jenkins, Playwright and Vitest
 
@@ -159,10 +185,10 @@ recommendation.
 
 - 🎓 **B.Sc. in Biological Science**, University of Peradeniya (majors: Computer Science, Chemistry, Statistics)
 - 🎓 **Diploma in BIT**, University of Colombo School of Computing
+- 🤖 **AI Engineer Bootcamp**, STEMLink
 - 📜 **Angular: Building Large Applications**, LinkedIn (2025)
 - 📜 **React: Creating and Hosting a Full-Stack Site**, LinkedIn (2023)
 - 📜 **MySQL Advanced Topics**, LinkedIn (2023)
-- 🤖 **AI Engineer programme**, STEMLink (final project: AgriVibe)
 
 ## 🌱 Beyond code
 
@@ -171,10 +197,10 @@ recommendation.
 - ⚽ School football team
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1200&color=7C3AED&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!;Let's+build+something+great+together." alt="Thanks for visiting" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=7C3AED&center=true&vCenter=true&width=640&lines=Turning+complex+problems+into+simple%2C+scalable+software.;Let's+connect+on+LinkedIn." alt="Turning complex problems into simple, scalable software." />
 </p>
 
 <!-- Footer banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f766e&height=120&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f766e&height=120&section=footer" alt="" />
 </p>
