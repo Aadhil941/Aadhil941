@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://aadhil-ahamad.base44.app"><img src="https://img.shields.io/badge/Portfolio-aadhil--ahamad-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" title="See my portfolio" /></a>
   <a href="https://www.linkedin.com/in/aadhil941/"><img src="https://img.shields.io/badge/LinkedIn-aadhil941-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="Connect on LinkedIn" /></a>
-  <a href="mailto:aadhil116@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" title="Send me an email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aadhil116@gmail.com"><img src="https://img.shields.io/badge/Email-aadhil116%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: aadhil116@gmail.com" title="Email me at aadhil116@gmail.com" /></a>
   <img src="https://img.shields.io/badge/Experience-6%2B%20years-0f766e?style=for-the-badge&logo=codeforces&logoColor=white" alt="6+ years of experience" title="6+ years in software engineering" />
   <img src="https://img.shields.io/badge/Location-Kandy%2C%20Sri%20Lanka-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Kandy, Sri Lanka" title="Based in Kandy, Sri Lanka" />
 </p>
@@ -168,13 +168,11 @@ with LangGraph, RAG and MCP.
   <a href="https://github.com/Aadhil941/ADS-CRM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=ADS-CRM&theme=tokyonight&hide_border=true" alt="ADS-CRM" /></a>
   <a href="https://github.com/Aadhil941/Gmail-Viewer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=Gmail-Viewer&theme=tokyonight&hide_border=true" alt="Gmail-Viewer" /></a>
   <a href="https://github.com/Aadhil941/agrivibes"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=agrivibes&theme=tokyonight&hide_border=true" alt="agrivibes" /></a>
-  <a href="https://github.com/Aadhil941/Laravel-Socialite-Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=Laravel-Socialite-Project&theme=tokyonight&hide_border=true" alt="Laravel-Socialite-Project" /></a>
 </p>
 
 - **Customer Account Management** (ADS-CRM): React + TypeScript and Node.js on PostgreSQL, clean architecture, OpenAPI, Docker, Playwright and Vitest
 - **Gmail Viewer**: a secure Gmail viewer with Google OAuth2 (XOAUTH2), IMAP sync, JWT and background jobs
 - **AgriVibe**: a multi-agent paddy advisor; my fork adds guardrails, clarifying questions, evaluations and an AWS deployment
-- **Social sign-in demo**: Google, GitHub, LinkedIn and Slack sign-in with an Angular SPA and a Laravel API (Sanctum, Docker)
 
 ## 📊 GitHub stats
 
@@ -206,7 +204,7 @@ with LangGraph, RAG and MCP.
 <p align="center">
   <a href="https://aadhil-ahamad.base44.app"><img src="https://img.shields.io/badge/Portfolio-aadhil--ahamad-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" title="See my portfolio" /></a>
   <a href="https://www.linkedin.com/in/aadhil941/"><img src="https://img.shields.io/badge/LinkedIn-aadhil941-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="Connect on LinkedIn" /></a>
-  <a href="mailto:aadhil116@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" title="Send me an email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aadhil116@gmail.com"><img src="https://img.shields.io/badge/Email-aadhil116%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: aadhil116@gmail.com" title="Email me at aadhil116@gmail.com" /></a>
 </p>
 
 <p align="center"><i>Always happy to talk about full-stack architecture and agentic AI workflows.</i></p>
