@@ -1,14 +1,15 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:2563eb,100:7c3aed&height=200&section=header&text=Aadhil%20Ahamad&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Senior%20Software%20Engineer%20%7C%20Full%20Stack%20%7C%20AI%20and%20Agentic%20Systems&descAlignY=58&descSize=18" alt="Aadhil Ahamad, Senior Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:2563eb,100:7c3aed&height=200&section=header&text=Aadhil%20Ahamad&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Senior%20Full-Stack%20Engineer%20%7C%20Agentic%20AI%20Workflows&descAlignY=58&descSize=18" alt="Aadhil Ahamad, Senior Full-Stack Engineer" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Senior+Software+Engineer+%40+OSOS;6%2B+years+building+scalable+full-stack+systems;Angular%2C+React%2C+Laravel+and+Node.js;Building+multi-agent+AI+systems+with+LangChain;Agentic+workflows+with+Claude+Code+and+Cursor" alt="Senior Software Engineer, full stack and AI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Senior+Full-Stack+Engineer+%40+OSOS;6%2B+years+building+scalable+full-stack+systems;Angular%2C+React%2C+Laravel+and+Node.js;Agentic+AI+workflows+with+Claude+Code+and+Cursor;Multi-agent+AI+with+LangGraph+and+RAG" alt="Senior Full-Stack Engineer with agentic AI workflows" />
 </p>
 
 <p align="center">
+  <a href="https://aadhil-ahamad.base44.app"><img src="https://img.shields.io/badge/Portfolio-aadhil--ahamad-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" title="See my portfolio" /></a>
   <a href="https://www.linkedin.com/in/aadhil941/"><img src="https://img.shields.io/badge/LinkedIn-aadhil941-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="Connect on LinkedIn" /></a>
   <a href="mailto:aadhil116@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" title="Send me an email" /></a>
   <img src="https://img.shields.io/badge/Experience-6%2B%20years-0f766e?style=for-the-badge&logo=codeforces&logoColor=white" alt="6+ years of experience" title="6+ years in software engineering" />
@@ -23,8 +24,10 @@ I'm **Aadhil**, a **Senior Software Engineer** who loves turning messy business 
 maintainable** software. For **6+ years** I've built enterprise and SaaS platforms end to end: from multi-tenant
 architecture and APIs to the UI people use every day.
 
-Lately I've been going deep into **AI engineering**: multi-agent systems, retrieval, guardrails, evaluation and
-**agentic development workflows**, and bringing the same engineering discipline to them that I use for web systems.
+I also build with **agentic AI workflows**: multi-agent orchestration with Claude Code and Ruflo in day-to-day
+platform work, and AI-driven app builds with Base44 and Hermes Agent. In 2026 I completed the
+**STEM Link AI Engineer (Gen AI) programme**, where my final project was **AgriVibe**, a multi-agent advisor built
+with LangGraph, RAG and MCP.
 
 <table>
   <tr>
@@ -33,11 +36,11 @@ Lately I've been going deep into **AI engineering**: multi-agent systems, retrie
   </tr>
   <tr>
     <td>🎯 <b>Focus</b></td>
-    <td>Full-stack architecture · Multi-tenant SaaS · AI agents and agentic workflows</td>
+    <td>Full-stack architecture · Multi-tenant SaaS · Agentic AI workflows</td>
   </tr>
   <tr>
     <td>🌱 <b>Learning</b></td>
-    <td>LangChain and LangGraph · RAG and evaluations · LLM observability</td>
+    <td>LangGraph and RAG · Evaluations · LLM observability</td>
   </tr>
   <tr>
     <td>🗣️ <b>Languages</b></td>
@@ -152,7 +155,8 @@ Lately I've been going deep into **AI engineering**: multi-agent systems, retrie
 | When | Role | Highlights |
 |---|---|---|
 | **2025 – now** | 🚀 Senior Software Engineer (Full Stack), **OSOS** | Multi-tenant QHSE platform, real-time alerts, AI-assisted features, Ruflo multi-agent orchestration with Claude |
-| **2025 – now** | 🤖 AI-driven development | AI agents on a Telegram gateway (Base44, Hermes Agent), multi-agent systems with LangChain |
+| **2026** | 🎓 AI Engineer (Gen AI) programme, **STEM Link** | Final project AgriVibe: a multi-agent advisor with LangGraph, RAG and MCP, deployed on AWS |
+| **2025 – now** | 🤖 AI-driven development | AI agents on a Telegram gateway (Base44, Hermes Agent), agentic coding with Claude Code and Cursor |
 | **2021 – 2025** | 💻 Software Engineer (Full Stack), **OSOS** | Risk and reporting modules, HSE dashboards, club management platform |
 | **2021 – 2022** | 🎨 Frontend Developer (part-time), **Code Bridge Dev** | Hotel booking platform with React and Next.js, OTP login, Google Maps |
 | **2020 – 2021** | 🧩 Junior Software Developer, **OSOS** | School management system, automated attendance, Firebase notifications |
@@ -161,15 +165,16 @@ Lately I've been going deep into **AI engineering**: multi-agent systems, retrie
 ## 📂 Featured projects
 
 <p align="center">
-  <a href="https://github.com/Aadhil941/agrivibes"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=agrivibes&theme=tokyonight&hide_border=true" alt="agrivibes" /></a>
-  <a href="https://github.com/Aadhil941/Gmail-Viewer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=Gmail-Viewer&theme=tokyonight&hide_border=true" alt="Gmail-Viewer" /></a>
   <a href="https://github.com/Aadhil941/ADS-CRM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=ADS-CRM&theme=tokyonight&hide_border=true" alt="ADS-CRM" /></a>
+  <a href="https://github.com/Aadhil941/Gmail-Viewer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=Gmail-Viewer&theme=tokyonight&hide_border=true" alt="Gmail-Viewer" /></a>
+  <a href="https://github.com/Aadhil941/agrivibes"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=agrivibes&theme=tokyonight&hide_border=true" alt="agrivibes" /></a>
+  <a href="https://github.com/Aadhil941/Laravel-Socialite-Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aadhil941&repo=Laravel-Socialite-Project&theme=tokyonight&hide_border=true" alt="Laravel-Socialite-Project" /></a>
 </p>
 
-- **AgriVibe**: a multi-agent AI paddy advisor with guardrails, clarifying questions, evaluations and an AWS deployment
-- **Gmail List Viewer**: a secure Gmail viewer with OAuth2 (XOAUTH2), IMAP sync, JWT and background jobs
-- **CRM & Operations Platform**: contacts, leads, opportunities and BI dashboards
-- **Customer Account Management**: clean architecture, OpenAPI, Docker, Jenkins, Playwright and Vitest
+- **Customer Account Management** (ADS-CRM): React + TypeScript and Node.js on PostgreSQL, clean architecture, OpenAPI, Docker, Playwright and Vitest
+- **Gmail Viewer**: a secure Gmail viewer with Google OAuth2 (XOAUTH2), IMAP sync, JWT and background jobs
+- **AgriVibe**: a multi-agent paddy advisor; my fork adds guardrails, clarifying questions, evaluations and an AWS deployment
+- **Social sign-in demo**: Google, GitHub, LinkedIn and Slack sign-in with an Angular SPA and a Laravel API (Sanctum, Docker)
 
 ## 📊 GitHub stats
 
@@ -185,7 +190,7 @@ Lately I've been going deep into **AI engineering**: multi-agent systems, retrie
 
 - 🎓 **B.Sc. in Biological Science**, University of Peradeniya (majors: Computer Science, Chemistry, Statistics)
 - 🎓 **Diploma in BIT**, University of Colombo School of Computing
-- 🤖 **AI Engineer Bootcamp**, STEMLink
+- 🤖 **AI Engineer (Gen AI) Programme**, STEM Link (2026): final project AgriVibe
 - 📜 **Angular: Building Large Applications**, LinkedIn (2025)
 - 📜 **React: Creating and Hosting a Full-Stack Site**, LinkedIn (2023)
 - 📜 **MySQL Advanced Topics**, LinkedIn (2023)
@@ -196,9 +201,15 @@ Lately I've been going deep into **AI engineering**: multi-agent systems, retrie
 - 💼 Junior Treasurer, Muslim Majlis, University of Peradeniya: career guidance and seminar programmes
 - ⚽ School football team
 
+## 🤝 Let's connect
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=7C3AED&center=true&vCenter=true&width=640&lines=Turning+complex+problems+into+simple%2C+scalable+software.;Let's+connect+on+LinkedIn." alt="Turning complex problems into simple, scalable software." />
+  <a href="https://aadhil-ahamad.base44.app"><img src="https://img.shields.io/badge/Portfolio-aadhil--ahamad-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" title="See my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aadhil941/"><img src="https://img.shields.io/badge/LinkedIn-aadhil941-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="Connect on LinkedIn" /></a>
+  <a href="mailto:aadhil116@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" title="Send me an email" /></a>
 </p>
+
+<p align="center"><i>Always happy to talk about full-stack architecture and agentic AI workflows.</i></p>
 
 <!-- Footer banner -->
 <p align="center">
